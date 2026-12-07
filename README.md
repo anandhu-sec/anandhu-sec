@@ -75,9 +75,9 @@ Exploring security tools, network analysis, vulnerability assessment, and practi
 ## 🤝 Connect With Me
 
 - **GitHub:** https://github.com/anandhu-sec
-- **LinkedIn:** [Add your LinkedIn URL]
-- **Email:** [Add your professional email]
-
+- **LinkedIn:** 
+- **Email:** anandhums.cyber@gmail.com
+- **TRYHACKME:** https://tryhackme.com/p/anandhums.cyber
 ---
 
 ### 💡 "Learn. Explore. Secure. Repeat."
