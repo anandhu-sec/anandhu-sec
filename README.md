@@ -68,18 +68,4 @@ Exploring security tools, network analysis, vulnerability assessment, and practi
 - Improving web application security skills
 - Understanding common vulnerabilities and their remediation
 - Developing Python scripting skills
-- Building practical cybersecurity projects
-
----
-
-## 🤝 Connect With Me
-
-- **GitHub:** https://github.com/anandhu-sec
-- **LinkedIn:** https://www.linkedin.com/in/anandhu-ms-
-- **Email:** anandhums.cyber@gmail.com
-- **TRYHACKME:** https://tryhackme.com/p/anandhums.cyber
----
-
-### 💡 "Learn. Explore. Secure. Repeat."
-
-*Always learning, always building, and always exploring cybersecurity.*
+- Building 
